@@ -191,9 +191,6 @@
     "libvpl": {
       "version": "2023.4.0"
     },
-    "libvpx": {
-      "version": "1.17.0"
-    },
     "libwebp": {
       "version": "1.6.0"
     },
@@ -231,8 +228,8 @@
       "version": "0.42.0"
     },
     "mpv-git": {
-      "version": "1eab28e7b5adab874dbe3dc5bb3883ec34be3d94",
-      "revision": "1eab28e7b5adab874dbe3dc5bb3883ec34be3d94"
+      "version": "33b4c0511245924df90071f9302c4eb74b0282f8",
+      "revision": "33b4c0511245924df90071f9302c4eb74b0282f8"
     },
     "mpv-menu-plugin": {
       "version": "2.4.1"
