@@ -5,7 +5,7 @@
       "version": "16.2.0"
     },
     "LLVM": {
-      "version": "23.1.6"
+      "version": "23.1.7"
     },
     "Mingw-w64": {
       "version": "20261120_17.0.0_x64-ucrt_785e1c5ed8eaa120bf5a7423e0a3ff6bfccb454c"
@@ -103,7 +103,7 @@
       "version": "0.17.5"
     },
     "libbluray": {
-      "version": "1.5.1"
+      "version": "1.5.2"
     },
     "libbs2b": {
       "version": "3.1.0"
@@ -158,7 +158,7 @@
       "version": "0.2.2"
     },
     "libsdl2": {
-      "version": "3.4.20"
+      "version": "3.4.22"
     },
     "libsixel": {
       "version": "1.10.5"
@@ -253,7 +253,7 @@
       "version": "1.25.2"
     },
     "openssl": {
-      "version": "4.1.0",
+      "version": "4.1.1",
       "url": "https://archlinux.org/packages/core/x86_64/openssl/"
     },
     "opus": {
