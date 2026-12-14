@@ -8,7 +8,7 @@
       "version": "23.1.7"
     },
     "Mingw-w64": {
-      "version": "20261120_17.0.0_x64-ucrt_785e1c5ed8eaa120bf5a7423e0a3ff6bfccb454c"
+      "version": "20261207_17.0.0_x64-ucrt_d74a67412f97ee32ee26e457b1ba73b174dfa599"
     },
     "Mingw-w64-custom": {
       "version": "20240821_14.2.1_x64-ucrt_09b612f2101afc42acbb996f524895e0e95b35dd"
@@ -47,7 +47,7 @@
       "version": "4.5.1"
     },
     "curl": {
-      "version": "8_23_0"
+      "version": "8_24_0"
     },
     "dav1d": {
       "version": "1.5.5"
@@ -194,9 +194,6 @@
     "libvpx": {
       "version": "1.17.0"
     },
-    "libwebp": {
-      "version": "1.6.0"
-    },
     "libxml2": {
       "version": "2.15.4"
     },
@@ -231,8 +228,8 @@
       "version": "0.42.0"
     },
     "mpv-git": {
-      "version": "afd386480c27e8556e9fdef503a9ca82ab754d4f",
-      "revision": "afd386480c27e8556e9fdef503a9ca82ab754d4f"
+      "version": "55de5f1627c4a1b308fb08d420a34d09798a34ec",
+      "revision": "55de5f1627c4a1b308fb08d420a34d09798a34ec"
     },
     "mpv-menu-plugin": {
       "version": "2.4.1"
@@ -244,7 +241,7 @@
       "version": "3.02"
     },
     "nginx": {
-      "version": "1.31.10"
+      "version": "1.31.11"
     },
     "ninja": {
       "version": "1.13.2"
@@ -305,7 +302,7 @@
       "version": "1.3.0"
     },
     "yt-dlp": {
-      "version": "2026.12.06"
+      "version": "2026.12.12"
     },
     "zlib": {
       "version": "2.3.3"
