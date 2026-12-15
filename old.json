@@ -5,7 +5,7 @@
       "version": "16.2.0"
     },
     "LLVM": {
-      "version": "23.1.7"
+      "version": "23.1.8"
     },
     "Mingw-w64": {
       "version": "20261207_17.0.0_x64-ucrt_d74a67412f97ee32ee26e457b1ba73b174dfa599"
@@ -231,8 +231,8 @@
       "version": "0.42.0"
     },
     "mpv-git": {
-      "version": "55de5f1627c4a1b308fb08d420a34d09798a34ec",
-      "revision": "55de5f1627c4a1b308fb08d420a34d09798a34ec"
+      "version": "412645e6e2cec228d6f3360e0e88f1f6bcdeddb1",
+      "revision": "412645e6e2cec228d6f3360e0e88f1f6bcdeddb1"
     },
     "mpv-menu-plugin": {
       "version": "2.4.1"
