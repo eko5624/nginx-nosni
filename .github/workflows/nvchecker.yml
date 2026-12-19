@@ -4,11 +4,11 @@ on:
   workflow_dispatch:
   #schedule:
   #- cron: '0 0 * * *'
-    inputs:
+inputs:
       reason:
         description: '触发来源'
         required: false
-        default: 'cron-job.org'
+        default: 'cloudflare cron'
 
 jobs:
   version_check:
