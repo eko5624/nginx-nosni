@@ -44,7 +44,7 @@
       "version": "1.0.8"
     },
     "cmake": {
-      "version": "4.5.1"
+      "version": "4.5.2"
     },
     "curl": {
       "version": "8_24_0"
@@ -130,7 +130,7 @@
       "version": "1.19.1"
     },
     "libjpeg": {
-      "version": "3.2.1"
+      "version": "3.2.2"
     },
     "libjxl": {
       "version": "0.13.0"
@@ -231,8 +231,8 @@
       "version": "0.42.0"
     },
     "mpv-git": {
-      "version": "412645e6e2cec228d6f3360e0e88f1f6bcdeddb1",
-      "revision": "412645e6e2cec228d6f3360e0e88f1f6bcdeddb1"
+      "version": "af46702b0501c33c3affee36bd0b2ea871528b83",
+      "revision": "af46702b0501c33c3affee36bd0b2ea871528b83"
     },
     "mpv-menu-plugin": {
       "version": "2.4.1"
@@ -272,7 +272,7 @@
       "version": "2026.5"
     },
     "spirv-cross": {
-      "version": "1.4.363.0"
+      "version": "1.4.370.0"
     },
     "subrandr": {
       "version": "1.5.0"
