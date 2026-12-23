@@ -91,7 +91,7 @@
       "url": "https://archlinux.org/packages/extra/x86_64/lcms2/"
     },
     "libarchive": {
-      "version": "3.8.11"
+      "version": "3.8.12"
     },
     "libaribb24": {
       "version": "1.0.3"
@@ -195,7 +195,7 @@
       "version": "1.17.0"
     },
     "libwebp": {
-      "version": "1233"
+      "version": "1.6.0"
     },
     "libxml2": {
       "version": "2.15.4"
