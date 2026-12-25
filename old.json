@@ -112,7 +112,7 @@
       "version": "0.99.beta20"
     },
     "libdovi": {
-      "version": "3.4.0"
+      "version": "3.5.0"
     },
     "libdvdcss": {
       "version": "1.6.0",
@@ -189,7 +189,7 @@
       "url": "https://archlinux.org/packages/extra/x86_64/libvorbis/"
     },
     "libvpl": {
-      "version": "2023.4.0"
+      "version": "2.18.0"
     },
     "libvpx": {
       "version": "1.17.0"
